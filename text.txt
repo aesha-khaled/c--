@@ -1,0 +1,28 @@
+================ FULL LOG ================
+2 Enroll 167834 12 OK
+2 Swap 65431 34->12 Rejected Unknown
+
+================ SUMMARY ================
+Request Outcomes (enroll requests):
+  Total     : 1
+  Accepted  : 1
+  Waitlisted: 0
+  Rejected  : 0
+  Swap requests: 1 (OK 0, Rejected 1)
+Waitlist Latency & Churn:
+  Average time-to-enroll: N/A (no promotions)
+  Total promotions (churn): 0
+Section Utilization:
+  12: 1/40 = 2.50%
+  43: 0/20 = 0.00%
+  54: 0/24 = 0.00%
+  56: 0/60 = 0.00%
+  50: 0/100 = 0.00%
+Fairness (acceptance rate by level):
+  Senior: 0/0 OK = 0.00%  (waitlisted 0, rejected 0)
+  Junior: 1/1 OK = 100.00%  (waitlisted 0, rejected 0)
+  Sophomore: 0/0 OK = 0.00%  (waitlisted 0, rejected 0)
+  Freshman: 0/0 OK = 0.00%  (waitlisted 0, rejected 0)
+Conflicts prevented:
+  Time: 0   Prereq: 0   Credits: 0
+  Other (Duplicate/Closed/Full/Unknown...): 1  [Duplicate 0]
